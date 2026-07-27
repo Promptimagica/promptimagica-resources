@@ -22,8 +22,14 @@ https://promptimagica.com/
 
 ## Featured Resource
 
+
+
+
+
 20 AI LinkedIn Profile Picture Prompts:
 
-[Add your Medium article link here]
+https://medium.com/@imagicaprmpt/20-best-ai-linkedin-profile-picture-prompts-for-a-professional-headshot-e9656dd554ce
+<img width="1265" height="36" alt="image" src="https://github.com/user-attachments/assets/fe57758f-e109-45fd-965c-18018030c8cb" />
+
 
 Explore different professional portrait styles, executive looks, and personal branding ideas created with AI prompts.
